@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "skills": {
+    "dont-waffle": {
+      "source": "m-t-a97/agent-skills",
+      "commit": "ab31f842d638634426d527d13b31d7eb9e007de2",
+      "sourceType": "github",
+      "skillPath": "skills/dont-waffle/SKILL.md",
+      "computedHash": "e66c99732792b8449600e8da8c0917e8e8482dc0dc2c4cb82da9e7c6f30ca209"
+    },
+    "functional-solid-typescript": {
+      "source": "m-t-a97/agent-skills",
+      "commit": "ab31f842d638634426d527d13b31d7eb9e007de2",
+      "sourceType": "github",
+      "skillPath": "skills/functional-solid-typescript/SKILL.md",
+      "computedHash": "2e877925da15713354a9ad912c2393b6cad869b023036fa89a2766dec2845b4b"
+    },
+    "impeccable": {
+      "source": "pbakaus/impeccable",
+      "commit": "be9e2608003a9eb5248ce021c92789c014fd3360",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "computedHash": "234be67eac266e5641ca94c04a1e13a8bc8d811ae6913db63a899cac5fc7fd41"
+    }
+  }
+}
