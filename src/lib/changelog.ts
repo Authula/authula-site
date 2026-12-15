@@ -1,5 +1,19 @@
 import { loader } from "fumadocs-core/source";
-import { changelog } from "fumadocs-mdx:collections/server";
+import { pageSchema } from "fumadocs-core/source/schema";
+import { defineDocs } from "fumadocs-mdx/macro";
+import { z } from "zod";
+
+export const changelog = defineDocs({
+  dir: "content/changelog",
+  docs: {
+    async: false,
+    schema: pageSchema.extend({
+      date: z.string(),
+      version: z.string().optional(),
+      type: z.enum(["feature", "fix", "breaking", "improvement"]).optional(),
+    }),
+  },
+});
 
 export const changelogSource = loader({
   baseUrl: "/changelog",
