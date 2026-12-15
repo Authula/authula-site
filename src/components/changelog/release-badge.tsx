@@ -17,8 +17,8 @@ export const releaseTypeMeta: Record<ReleaseType, ReleaseTypeMeta> = {
   feature: {
     label: "Feature",
     icon: Sparkles,
-    className: "border-home-accent-line bg-home-accent-soft text-home-accent-bright",
-    dotClassName: "bg-home-accent-bright",
+    className: "border-green-500/30 bg-green-500/10 text-green-400",
+    dotClassName: "bg-green-400",
   },
   improvement: {
     label: "Improvement",
@@ -29,8 +29,8 @@ export const releaseTypeMeta: Record<ReleaseType, ReleaseTypeMeta> = {
   fix: {
     label: "Fix",
     icon: Wrench,
-    className: "border-home-line bg-white/[0.03] text-home-muted-strong",
-    dotClassName: "bg-home-muted-strong",
+    className: "border-amber-500/30 bg-amber-500/10 text-amber-400",
+    dotClassName: "bg-amber-400",
   },
   breaking: {
     label: "Breaking",
