@@ -1,0 +1,30 @@
+---
+title: New Update - v1.52.0
+date: 2026-12-15
+version: v1.52.0
+type: fix
+---
+
+## What's New
+
+- fix(rate-limit): stop counter keys losing their TTL (#251)
+- refactor(jwt): remove dead code and schedule credential cleanup (#245)
+- chore: migrate jwx v3 to v4 (#244)
+- feat(plugins): initialize enabled plugins in dependency order (#240)
+- fix(migrations): skip MySQL insert alias (#239)
+
+---
+
+## Get Started
+
+### Standalone Mode
+
+```bash
+$ docker pull ghcr.io/authula/authula:v1.52.0
+```
+
+### Library Mode
+
+```bash
+$ go get github.com/Authula/authula@v1.52.0
+```
